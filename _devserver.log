@@ -1,0 +1,12 @@
+﻿
+> webjingp@0.1.0 dev
+> next dev --hostname 0.0.0.0
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3939
+- Network:       http://0.0.0.0:3939
+- Environments: .env.local
+✓ Ready in 263ms
+
+ GET / 200 in 308ms (next.js: 121ms, application-code: 186ms)
+ POST /api/analyze 200 in 67s (next.js: 323ms, application-code: 67s)
